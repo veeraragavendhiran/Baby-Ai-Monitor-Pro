@@ -1,0 +1,21 @@
+version: '3.9'
+
+services:
+  backend:
+    build: ./backend
+    ports:
+      - "${FASTAPI_PORT:-8000}:8000"
+    volumes:
+      - .:/app
+    env_file:
+      - .env
+    depends_on:
+      - redis
+      # - mlflow    # uncomment later
+
+  redis:
+    image: redis:7-alpine
+    ports:
+      - "6379:6379"
+
+  # We'll add mlflow, ollama, celery later in phase 3

@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# ML / large files
+*.h5
+*.pth
+*.pt
+*.onnx
+*.tflite
+edge-impulse-model/
+models/trained/
+wandb/
+mlruns/
+
+# Docker / env
+.env
+docker-compose.override.yml
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Node.js (if using any frontend later)
+node_modules/
